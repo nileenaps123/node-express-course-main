@@ -7,7 +7,7 @@ const register = async (req, res) => {
   const token = user.createJWT()
   res.status(StatusCodes.CREATED).json({ user: { name: user.name,email: user.email,
                           lastName: user.lastName,location: user.location, token }})
-}
+} 
 
 const login = async (req, res) => {
   const { email, password } = req.body
